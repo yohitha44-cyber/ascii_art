@@ -1,0 +1,12 @@
+body { font-family: system-ui, sans-serif; background: #fafaf7; color: #1d1d1b; margin: 0; }
+main { max-width: 760px; margin: 0 auto; padding: 20px 16px 40px; }
+.sub { color: #6b6b66; }
+.card { background: #fff; border: 1px solid #dcdcd4; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+label { display: block; margin-top: 12px; font-size: 0.9rem; color: #6b6b66; }
+.check { display: flex; gap: 8px; align-items: center; }
+input[type=range], select { width: 100%; }
+select { padding: 8px; }
+button { background: #c8501f; color: #fff; border: 0; border-radius: 8px; padding: 10px 16px; font-size: 1rem; cursor: pointer; margin-right: 8px; }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+.output { overflow: auto; background: #111; color: #e8e8e0; border-radius: 8px; padding: 12px; max-height: 70vh; margin-top: 12px; }
+pre { margin: 0; font-family: Consolas, Menlo, monospace; line-height: 1; font-size: 7px; }

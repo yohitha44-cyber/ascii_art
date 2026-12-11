@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASCII Art Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>ASCII Art Converter</h1>
+    <p class="sub">Upload a photo and turn it into text art. Runs fully in your browser.</p>
+
+    <section class="card">
+      <input type="file" id="file" accept="image/*">
+
+      <label>Width: <span id="widthValue">100</span> characters</label>
+      <input type="range" id="width" min="20" max="200" value="100">
+
+      <label>Character style</label>
+      <select id="style">
+        <option value="@%#*+=-:. ">Classic</option>
+        <option value="█▓▒░ ">Blocks</option>
+        <option value="01 ">Binary</option>
+      </select>
+
+      <label class="check"><input type="checkbox" id="invert"> Invert brightness</label>
+    </section>
+
+    <section class="card">
+      <div class="buttons">
+        <button id="copy" disabled>Copy text</button>
+        <button id="download" disabled>Download .txt</button>
+      </div>
+      <label>Zoom</label>
+      <input type="range" id="zoom" min="4" max="14" value="7">
+      <div class="output"><pre id="art">Your ASCII art will appear here.</pre></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
